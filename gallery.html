@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-ON! 照片墙</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-gallery">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="K-ON! 首页">
+        <img class="logo__image" src="assets/images/logo-k-on.png" alt="K-ON! 轻音少女 logo">
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="index.html">首页</a>
+        <a class="site-nav__link" href="characters.html">轻音部</a>
+        <a class="site-nav__link is-active" href="gallery.html">照片墙</a>
+      </nav>
+    </header>
+
+    <main class="page-main page-main--gallery">
+      <section class="gallery-board" data-gallery-board>
+        <button class="gallery-photo photo-a" type="button" data-lightbox-src="assets/images/thumb-1920-392761.jpg" data-lightbox-alt="轻音部成员围成一圈看向镜头">
+          <img src="assets/images/thumb-1920-392761.jpg" alt="轻音部成员围成一圈看向镜头">
+        </button>
+        <button class="gallery-photo photo-b" type="button" data-lightbox-src="assets/images/thumb-1920-434443.jpg" data-lightbox-alt="轻音部成员在教室黑板前合影">
+          <img src="assets/images/thumb-1920-434443.jpg" alt="轻音部成员在教室黑板前合影">
+        </button>
+        <button class="gallery-photo photo-c" type="button" data-lightbox-src="assets/images/thumb-1920-602974.jpg" data-lightbox-alt="轻音部成员靠在一起合影">
+          <img src="assets/images/thumb-1920-602974.jpg" alt="轻音部成员靠在一起合影">
+        </button>
+        <button class="gallery-photo photo-d" type="button" data-lightbox-src="assets/images/thumb-1920-602997.jpg" data-lightbox-alt="轻音部成员穿着不同装扮拍照">
+          <img src="assets/images/thumb-1920-602997.jpg" alt="轻音部成员穿着不同装扮拍照">
+        </button>
+        <button class="gallery-photo photo-e" type="button" data-lightbox-src="assets/images/thumb-1920-603031.jpg" data-lightbox-alt="轻音部成员和乐器在楼梯间">
+          <img src="assets/images/thumb-1920-603031.jpg" alt="轻音部成员和乐器在楼梯间">
+        </button>
+        <button class="gallery-photo photo-f" type="button" data-lightbox-src="assets/images/thumb-1920-603078.jpg" data-lightbox-alt="轻音部成员在活动室里比出手势">
+          <img src="assets/images/thumb-1920-603078.jpg" alt="轻音部成员在活动室里比出手势">
+        </button>
+        <button class="gallery-photo photo-g" type="button" data-lightbox-src="assets/images/thumb-1920-604153.jpg" data-lightbox-alt="轻音部成员穿着印字白T站成一排">
+          <img src="assets/images/thumb-1920-604153.jpg" alt="轻音部成员穿着印字白T站成一排">
+        </button>
+        <button class="gallery-photo photo-h" type="button" data-lightbox-src="assets/images/thumb-1920-722319.jpg" data-lightbox-alt="秋山澪与贝斯的特写风格图片">
+          <img src="assets/images/thumb-1920-722319.jpg" alt="秋山澪与贝斯的特写风格图片">
+        </button>
+        <button class="gallery-photo photo-i" type="button" data-lightbox-src="assets/images/thumb-1920-739582.jpg" data-lightbox-alt="田井中律和秋山澪在街头拿着冰淇淋">
+          <img src="assets/images/thumb-1920-739582.jpg" alt="田井中律和秋山澪在街头拿着冰淇淋">
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <div class="lightbox" data-lightbox hidden>
+    <button class="lightbox__close" type="button" aria-label="关闭照片预览">×</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__image" src="" alt="">
+    </figure>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

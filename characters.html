@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-ON! 轻音部</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-characters">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="K-ON! 首页">
+        <img class="logo__image" src="assets/images/logo-k-on.png" alt="K-ON! 轻音少女 logo">
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="index.html">首页</a>
+        <a class="site-nav__link is-active" href="characters.html">轻音部</a>
+        <a class="site-nav__link" href="gallery.html">照片墙</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-intro">
+        <p class="eyebrow">Character Stage</p>
+        <h1>轻音部</h1>
+      </section>
+
+      <section class="character-stage" data-character-stage>
+        <button class="character-back" type="button" data-character-back aria-label="返回角色列表">
+          返回角色列表
+        </button>
+
+        <div class="character-feature" data-character-feature aria-live="polite">
+          <div class="character-feature__image-wrap">
+            <img class="character-feature__image" src="assets/images/yui-cover.jpg" alt="平泽唯角色封面">
+          </div>
+          <div class="character-feature__badge">Now Playing</div>
+        </div>
+
+        <div class="character-lineup" aria-label="角色列表">
+          <button class="character-card" type="button" data-character data-name="平泽唯 Yui Hirasawa" data-role="轻音部主唱 / 吉他手" data-relation="轻音部核心成员，忧的姐姐" data-quote="一起吃点心吧。" data-image="assets/images/yui-cover.jpg" data-alt="平泽唯角色封面" data-short-name="唯">
+            <span class="character-card__photo"><img src="assets/images/yui-cover.jpg" alt="平泽唯角色封面"></span>
+            <span class="character-card__name">唯</span>
+          </button>
+          <button class="character-card" type="button" data-character data-name="秋山澪 Mio Akiyama" data-role="贝斯手 / 作词担当" data-relation="律的青梅竹马" data-quote="别、别这样看着我……" data-image="assets/images/mio-cover.jpg" data-alt="秋山澪角色封面" data-short-name="澪">
+            <span class="character-card__photo"><img src="assets/images/mio-cover.jpg" alt="秋山澪角色封面"></span>
+            <span class="character-card__name">澪</span>
+          </button>
+          <button class="character-card" type="button" data-character data-name="田井中律 Ritsu Tainaka" data-role="鼓手 / 轻音部部长" data-relation="澪最熟悉的搭档" data-quote="好，气氛热起来了！" data-image="assets/images/cover-3.jpg" data-alt="田井中律角色封面" data-short-name="律">
+            <span class="character-card__photo"><img src="assets/images/cover-3.jpg" alt="田井中律角色封面"></span>
+            <span class="character-card__name">律</span>
+          </button>
+          <button class="character-card" type="button" data-character data-name="琴吹紬 Tsumugi Kotobuki" data-role="键盘手 / 茶会担当" data-relation="总会带来红茶和点心的大小姐" data-quote="来喝茶吧。" data-image="assets/images/cover.jpg" data-alt="琴吹紬角色封面" data-short-name="紬">
+            <span class="character-card__photo"><img src="assets/images/cover.jpg" alt="琴吹紬角色封面"></span>
+            <span class="character-card__name">梓</span>
+          </button>
+          <button class="character-card" type="button" data-character data-name="中野梓 Azusa Nakano" data-role="吉他手 / 后辈担当" data-relation="轻音部后加入的认真派后辈" data-quote="请认真练习！" data-image="assets/images/cover-1.jpg" data-alt="中野梓角色封面" data-short-name="梓">
+            <span class="character-card__photo"><img src="assets/images/cover-1.jpg" alt="中野梓角色封面"></span>
+            <span class="character-card__name">紬</span>
+          </button>
+          <button class="character-card" type="button" data-character data-name="平泽忧 Ui Hirasawa" data-role="唯的妹妹" data-relation="总是照顾姐姐的可靠家人" data-quote="姐姐就交给我吧。" data-image="assets/images/cover-2.jpg" data-alt="平泽忧角色封面" data-short-name="忧">
+            <span class="character-card__photo"><img src="assets/images/cover-2.jpg" alt="平泽忧角色封面"></span>
+            <span class="character-card__name">忧</span>
+          </button>
+        </div>
+
+        <article class="character-detail" data-character-detail>
+          <p class="character-detail__eyebrow">Member Profile</p>
+          <h2 class="character-detail__name">平泽唯 Yui Hirasawa</h2>
+          <p class="character-detail__role">轻音部主唱 / 吉他手</p>
+          <p class="character-detail__description">轻音部核心成员，忧的姐姐。</p>
+          <ul class="character-detail__meta">
+            <li><span>关系</span><strong>轻音部核心成员，忧的姐姐</strong></li>
+            <li><span>位置</span><strong>主唱 / 吉他</strong></li>
+          </ul>
+          <blockquote class="character-detail__quote">“一起吃点心吧。”</blockquote>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="eyebrow">K-on!</p>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
